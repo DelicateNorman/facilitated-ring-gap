@@ -1,0 +1,24 @@
+N 5 c 1 degree 30 gap in (14003318373, 14003318374) / 100000000000
+N 5 c 2 degree 30 gap in (14956659731, 14956659732) / 100000000000
+N 6 c 1 degree 62 gap in (7234264045, 7234264046) / 100000000000
+N 6 c 2 degree 62 gap in (9024426798, 9024426799) / 100000000000
+N 7 c 1 degree 126 gap in (4237660402, 4237660403) / 100000000000
+N 7 c 2 degree 126 gap in (5418697753, 5418697754) / 100000000000
+N 8 c 1 degree 254 gap in (2700452094, 2700452095) / 100000000000
+N 8 c 2 degree 254 gap in (3384405719, 3384405720) / 100000000000
+N 9 c 1 degree 510 gap in (1827909674, 1827909675) / 100000000000
+N 9 c 2 degree 510 gap in (2248300577, 2248300578) / 100000000000
+altered bounds rejected 40
+full tensor and empty intervals N 5 configurations 32
+full tensor and empty intervals N 6 configurations 64
+full tensor and empty intervals N 7 configurations 128
+full tensor and empty intervals N 8 configurations 256
+full tensor and empty intervals N 9 configurations 512
+exact triple identities 31250
+ordered tetrahedra 216 axis edges 168 max incidence 6
+angle insertion cases 7108
+angular difference sum / log(2), shell 32 1.57671732
+angular difference sum / log(2), shell 128 1.63531281
+angular difference sum / log(2), shell 512 1.64935747
+Poisson constants C, J 45.7774597918868607 20.3588287956710907
+log coefficient of splitting 3.13831705306393213
